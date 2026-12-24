@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ad5a2b"/>
+      <stop offset="100%" stop-color="#e48c58"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#g)"/>
+  <circle cx="500" cy="90" r="55" fill="#ffffff" fill-opacity="0.18"/>
+  <path d="M0 310 Q150 260 300 300 T600 280 L600 400 L0 400 Z" fill="#ffffff" fill-opacity="0.15"/>
+  <text x="50%" y="52%" dominant-baseline="middle" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="700">Taze Tatlilar</text>
+</svg>
