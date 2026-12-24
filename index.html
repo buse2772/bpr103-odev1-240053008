@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Sayfa – Alanya Kiyikafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./js/anasayfa.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="marka" href="./index.html">Alanya Kiyikafe</a>
+    <button class="menu-dugme" type="button" id="mobilMenuDugme" aria-expanded="false" aria-controls="anaGezinme">&#9776; Sayfalar</button>
+    <nav class="gezinme" id="anaGezinme" aria-label="Ana gezinme">
+      <a class="aktif" href="./index.html">Ana Sayfa</a>
+      <a href="./menu.html" id="menuBaglanti">Menü (0)</a>
+      <a href="./hakkimizda.html">Hakkımızda</a>
+      <a href="./iletisim.html">İletişim</a>
+    </nav>
+    <button class="tema-dugme" type="button" id="temaDugme">Koyu tema</button>
+  </header>
+  <main>
+    <section class="karsilama" aria-label="Karşılama">
+      <div class="karsilama-kutu">
+        <h1>Alanya Kiyikafe</h1>
+        <p class="slogan">Akdeniz esintisinde taze demlenen kahveler ve gün boyu sahil lezzetleri.</p>
+        <p id="acikKapaliRozet" class="rozet rozet-kapali">Kontrol ediliyor...</p>
+        <div class="eylem-grubu">
+          <a class="dugme birincil" href="./menu.html">Menüyü incele</a>
+          <a class="dugme ikincil" href="./iletisim.html">Masa ayırt</a>
+        </div>
+      </div>
+    </section>
+    <section class="bolum kapsayici" aria-labelledby="nedenBizBaslik">
+      <h2 id="nedenBizBaslik">Neden biz?</h2>
+      <div class="neden-biz-liste">
+        <article class="bilgi-karti">
+          <img src="./img/menu/turk-kahvesi.svg" alt="Bakır cezvede Türk kahvesi">
+          <h3>Günlük kavrum ve taze servis</h3>
+          <p>Çekirdekler haftalık kavrulur, her fincan sipariş anında hazırlanır.</p>
+        </article>
+        <article class="bilgi-karti">
+          <img src="./img/menu/limonata.svg" alt="Naneli soğuk limonata">
+          <h3>Sahile sıfır ferahlık</h3>
+          <p>Gölge terasımız ve rüzgâr kıran cam cephemizle dört mevsim rahat oturum.</p>
+        </article>
+        <article class="bilgi-karti">
+          <img src="./img/menu/tiramisu.svg" alt="Dilimlenmiş tiramisu">
+          <h3>Dengeli menü seçenekleri</h3>
+          <p>Vejetaryen tabaklardan hafif atıştırmalıklara kadar net içerikli seçki.</p>
+        </article>
+      </div>
+    </section>
+    <section class="bolum kapsayici" aria-labelledby="gununOnerisiBaslik">
+      <h2 id="gununOnerisiBaslik">Günün önerisi</h2>
+      <div class="onerilen-alan" id="gununOnerisiKutu"></div>
+      <button class="dugme ikincil" type="button" id="baskaOnerDugme">Başka öner</button>
+    </section>
+    <section class="bolum kapsayici" aria-labelledby="oneCikanlarBaslik">
+      <h2 id="oneCikanlarBaslik">Öne çıkanlar</h2>
+      <div class="urun-izgara" id="oneCikanlarIzgara"></div>
+    </section>
+  </main>
+  <aside class="kapsayici yan-not" aria-label="Hızlı bilgi">
+    <p>Rezervasyonlar aynı gün 18.00'e kadar telefon ve iletişim formu üzerinden alınır.</p>
+  </aside>
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>Adres: Kızlarpınarı Mah. Sahil Cad. No: 42, Alanya / Antalya</p>
+      <p>Çalışma saatleri: Her gün 08.00 – 22.00</p>
+      <p>Ödev 1 | Busenur Yalçın | 240053008</p>
+    </div>
+  </footer>
+</body>
+</html>

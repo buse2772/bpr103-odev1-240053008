@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menü – Alanya Kiyikafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./js/menu.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="marka" href="./index.html">Alanya Kiyikafe</a>
+    <button class="menu-dugme" type="button" id="mobilMenuDugme" aria-expanded="false" aria-controls="anaGezinme">&#9776; Sayfalar</button>
+    <nav class="gezinme" id="anaGezinme" aria-label="Ana gezinme">
+      <a href="./index.html">Ana Sayfa</a>
+      <a class="aktif" href="./menu.html" id="menuBaglanti">Menü (0)</a>
+      <a href="./hakkimizda.html">Hakkımızda</a>
+      <a href="./iletisim.html">İletişim</a>
+    </nav>
+    <button class="tema-dugme" type="button" id="temaDugme">Koyu tema</button>
+  </header>
+  <main class="kapsayici menu-duzeni">
+    <section class="menu-alani" aria-labelledby="menuBaslik">
+      <h1 id="menuBaslik">Menü</h1>
+      <div class="filtre-cubugu" role="group" aria-label="Kategori ve diyet filtreleri">
+        <div id="kategoriDugmeleri" class="kategori-grubu"></div>
+        <button class="filtre-dugme" type="button" id="vejetaryenDugme" aria-pressed="false">Yalnızca vejetaryen</button>
+      </div>
+      <div class="arama-alani">
+        <label for="menuArama">Menüde ara</label>
+        <input type="search" id="menuArama" placeholder="Örn. limonata, çikolata...">
+      </div>
+      <p id="menuOzet" class="menu-ozet" aria-live="polite"></p>
+      <div id="menuIzgara" class="urun-izgara"></div>
+    </section>
+    <aside class="sepet-paneli" aria-labelledby="sepetBaslik">
+      <h2 id="sepetBaslik">Sepet</h2>
+      <div id="sepetListe" class="sepet-liste"></div>
+      <p id="sepetOzet" class="sepet-ozet"></p>
+      <p id="sepetUyari" class="uyari-metin" role="alert"></p>
+      <button class="dugme ikincil" type="button" id="sepetiBosaltDugme">Sepeti boşalt</button>
+    </aside>
+  </main>
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>Adres: Kızlarpınarı Mah. Sahil Cad. No: 42, Alanya / Antalya</p>
+      <p>Çalışma saatleri: Her gün 08.00 – 22.00</p>
+      <p>Ödev 1 | Busenur Yalçın | 240053008</p>
+    </div>
+  </footer>
+</body>
+</html>
