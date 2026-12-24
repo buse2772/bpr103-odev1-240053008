@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hakkımızda – Alanya Kiyikafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./js/hakkimizda.js"></script>
+</head>
+<body>
+  <header class="ust-cubuk">
+    <a class="marka" href="./index.html">Alanya Kiyikafe</a>
+    <button class="menu-dugme" type="button" id="mobilMenuDugme" aria-expanded="false" aria-controls="anaGezinme">&#9776; Sayfalar</button>
+    <nav class="gezinme" id="anaGezinme" aria-label="Ana gezinme">
+      <a href="./index.html">Ana Sayfa</a>
+      <a href="./menu.html" id="menuBaglanti">Menü (0)</a>
+      <a class="aktif" href="./hakkimizda.html">Hakkımızda</a>
+      <a href="./iletisim.html">İletişim</a>
+    </nav>
+    <button class="tema-dugme" type="button" id="temaDugme">Koyu tema</button>
+  </header>
+  <main class="kapsayici hakkimizda-duzeni">
+    <div class="hakkimizda-icerik">
+      <article class="hikaye-karti">
+        <h1>Hikâyemiz</h1>
+        <p>Alanya Kiyikafe, sabah yürüyüşüne çıkan komşuların <strong>sıcak bir durak</strong> bulabilmesi için kuruldu. İlk günden beri aceleci zincir kalıpları yerine <em>dengeli demleme</em> anlayışını benimsiyoruz.</p>
+        <p>Yerel üreticilerden temin ettiğimiz narenciye ve süt ürünleriyle menümüzü mevsimine göre güncelliyoruz.</p>
+        <img src="./img/galeri/teras.svg" alt="Alanya Kiyikafe sahil terası">
+      </article>
+      <section class="bolum" aria-labelledby="yolculukBaslik">
+        <h2 id="yolculukBaslik">Bir fincan kahvenin yolculuğu</h2>
+        <ol class="adim-listesi">
+          <li>Yüksek rakımlı çiftliklerden yeşil çekirdek seçimi yapılır.</li>
+          <li>Küçük partilerde profil kavurma uygulanır.</li>
+          <li>Gaz salınımı için dinlendirme tankına alınır.</li>
+          <li>Demleme yöntemine göre öğütüm kalınlığı ayarlanır.</li>
+          <li>Sıcaklık ve oran kontrolüyle fincana aktarılır.</li>
+        </ol>
+      </section>
+      <section class="bolum" aria-labelledby="degerlerBaslik">
+        <h2 id="degerlerBaslik">Değerlerimiz</h2>
+        <ul class="deger-listesi">
+          <li>Şeffaf içerik ve net porsiyon bilgisi</li>
+          <li>Tek kullanımlık atığı azaltan servis düzeni</li>
+          <li>Yerel üreticiyle uzun vadeli iş birliği</li>
+          <li>Her misafire sakin ve saygılı karşılama</li>
+        </ul>
+      </section>
+      <section class="bolum" aria-labelledby="galeriBaslik">
+        <h2 id="galeriBaslik">Galeri</h2>
+        <div class="galeri-izgara">
+          <img src="./img/galeri/galeri-1.svg" alt="Sabah güneşi vuran kafe masaları">
+          <img src="./img/galeri/galeri-2.svg" alt="Barista espresso hazırlığı">
+          <img src="./img/galeri/galeri-3.svg" alt="Soğuk içecek bardakları">
+          <img src="./img/galeri/galeri-4.svg" alt="Taze kruvasan ve tatlı tabağı">
+          <img src="./img/galeri/galeri-5.svg" alt="Sahil yürüyüş yolu manzarası">
+          <img src="./img/galeri/galeri-6.svg" alt="Akşam aydınlatmalı oturma alanı">
+        </div>
+      </section>
+      <section class="bolum" aria-labelledby="ekipBaslik">
+        <h2 id="ekipBaslik">Ekibimiz</h2>
+        <div class="ekip-liste">
+          <article class="ekip-karti">
+            <img src="./img/ekip/ekip-1.svg" alt="Deniz Kaya portresi">
+            <h3>Deniz Kaya</h3>
+            <p>Baş Barista</p>
+          </article>
+          <article class="ekip-karti">
+            <img src="./img/ekip/ekip-2.svg" alt="Mert Arslan portresi">
+            <h3>Mert Arslan</h3>
+            <p>Mutfak Sorumlusu</p>
+          </article>
+          <article class="ekip-karti">
+            <img src="./img/ekip/ekip-3.svg" alt="Elif Demir portresi">
+            <h3>Elif Demir</h3>
+            <p>Misafir İlişkileri</p>
+          </article>
+        </div>
+      </section>
+      <p class="sosyal-satir">
+        <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram'da bizi takip edin</a>
+      </p>
+    </div>
+    <aside class="tarih-paneli" aria-labelledby="tarihlerBaslik">
+      <h2 id="tarihlerBaslik">Önemli tarihler</h2>
+      <ul class="tarih-listesi">
+        <li><strong>Haziran 2026:</strong> Sahil şubesinin açılışı</li>
+        <li><strong>Ağustos 2026:</strong> Yaz soğuk demleme seçkisi</li>
+        <li><strong>Kasım 2026:</strong> Pazar sabahı akustik buluşmaları</li>
+      </ul>
+    </aside>
+  </main>
+  <footer class="alt-bilgi">
+    <div class="kapsayici">
+      <p>Adres: Kızlarpınarı Mah. Sahil Cad. No: 42, Alanya / Antalya</p>
+      <p>Çalışma saatleri: Her gün 08.00 – 22.00</p>
+      <p>Ödev 1 | Busenur Yalçın | 240053008</p>
+    </div>
+  </footer>
+</body>
+</html>
